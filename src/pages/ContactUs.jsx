@@ -5,9 +5,9 @@ import { FaRegTrashAlt } from "react-icons/fa";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 
-const STORAGE_KEY = "chemicalSubmissions";
+const STORAGE_KEY = "travelIsland";
 
-export default function ChemicalSolutionForm() {
+const ContactUs = () => {
   const [formData, setFormData] = useState({
     name: "",
     email: "",
@@ -294,3 +294,5 @@ export default function ChemicalSolutionForm() {
     </>
   );
 }
+
+export default ContactUs

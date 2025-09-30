@@ -1,6 +1,5 @@
 # Island Travel Website
-
-Website travel sederhana yang dibuat dengan React.js + Tailwind CSS.  
+  
 Menampilkan halaman homepage dengan hero section, card fitur, list tour, navbar responsif, dan footer.
 
 ## Referensi
